@@ -1,0 +1,57 @@
+{
+  "name": "pac-man",
+  "version": "1.0.0",
+  "description": "A classic arcade maze game. Guide Pac-Man through the maze, eat every dot, and avoid the ghosts.",
+  "author": "Hudson1986",
+  "main": "electron/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.hudson1986.pacman",
+    "productName": "Pac-Man",
+    "copyright": "Copyright © 2027 Hudson1986",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "index.html",
+      "game.js",
+      "style.css",
+      "electron/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "Pac-Man-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Pac-Man",
+      "installerLanguages": [
+        "en_US"
+      ],
+      "language": "1033",
+      "include": "installer.nsh",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0"
+  }
+}

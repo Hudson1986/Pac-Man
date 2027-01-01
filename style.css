@@ -29,19 +29,21 @@ body {
 }
 
 .cabinet {
-  width: min(560px, 100%);
+  width: min(688px, 100%);
   background: linear-gradient(180deg, #151a38, var(--panel));
   border: 3px solid #3147b8;
   border-radius: 22px;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
-  padding: 18px 18px 14px;
+  padding: 18px 0 14px;
 }
 
 .hud {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 8px;
-  margin-bottom: 12px;
+  width: 100%;
+  margin: 0 0 12px;
+  padding: 0 24px;
   text-align: center;
 }
 
@@ -62,11 +64,13 @@ body {
   position: relative;
   display: grid;
   place-items: center;
+  width: 100%;
 }
 
 canvas {
-  width: 100%;
-  height: auto;
+  width: 504px;
+  height: 552px;
+  max-width: calc(100% - 48px);
   background: #000;
   border-radius: 12px;
   image-rendering: pixelated;
@@ -120,7 +124,7 @@ button {
 }
 
 .help {
-  margin: 12px 4px 0;
+  margin: 12px 24px 0;
   color: var(--muted);
   font-size: 13px;
   text-align: center;
