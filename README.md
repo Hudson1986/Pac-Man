@@ -1,5 +1,7 @@
 # Pac-Man
 
+**Download the Windows installer:** [GitHub Releases](https://github.com/Hudson1986/Pac-Man/releases)
+
 ![Pac-Man game with the cabinet border, inner background, maze, Pac-Man, dots, and ghosts](screenshot.png)
 
 Play the live game: [https://hudson1986.github.io/Pac-Man/](https://hudson1986.github.io/Pac-Man/)
