@@ -1,6 +1,6 @@
 # Pac-Man
 
-![Pac-Man game canvas showing the maze, Pac-Man, dots, and ghosts](screenshot.png)
+![Pac-Man game with the cabinet border, inner background, maze, Pac-Man, dots, and ghosts](screenshot.png)
 
 Play the live game: [https://hudson1986.github.io/Pac-Man/](https://hudson1986.github.io/Pac-Man/)
 
@@ -20,4 +20,4 @@ A simple browser Pac-Man game. Open `index.html` in a web browser — no install
 - `index.html` — page layout
 - `style.css` — look and overlay
 - `game.js` — maze, movement, ghosts, scoring
-- `screenshot.png` — canvas screenshot of the game
+- `screenshot.png` — screenshot of the game cabinet, including the border and inner background
