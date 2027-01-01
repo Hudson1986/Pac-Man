@@ -46,7 +46,7 @@
       ],
       "language": "1033",
       "include": "installer.nsh",
-      "installerSidebar": "build/installerSidebar.bmp",
+      "installerSidebar": null,
       "runAfterFinish": true,
       "deleteAppDataOnUninstall": false
     }
