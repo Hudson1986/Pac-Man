@@ -47,6 +47,7 @@
   const scoreEl = document.getElementById("score");
   const highEl = document.getElementById("high-score");
   const livesEl = document.getElementById("lives");
+  scoreEl.style.color = "orange";
 
   canvas.width = WIDTH;
   canvas.height = HEIGHT;
